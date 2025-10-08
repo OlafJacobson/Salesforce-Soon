@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <applicationVisibilities>
+        <application>Soon_Workforce_Management</application>
+        <visible>true</visible>
+    </applicationVisibilities>
+    <description>Grants access to the Soon Workforce Management application</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Soon Workforce Management User</label>
+</PermissionSet>

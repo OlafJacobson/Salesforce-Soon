@@ -1,0 +1,86 @@
+.soon-container {
+    width: 100%;
+    height: calc(100vh - 60px);
+    min-height: calc(100vh - 60px);
+    position: relative;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+}
+
+.soon-iframe {
+    width: 100%;
+    height: calc(100vh - 60px);
+    min-height: calc(100vh - 60px);
+    border: none;
+    display: block;
+}
+
+/* Hide the Salesforce page header - more aggressive approach */
+:host {
+    --slds-c-page-header-spacing-block-start: 0;
+    --slds-c-page-header-spacing-block-end: 0;
+}
+
+/* Target the page header specifically */
+.slds-page-header {
+    display: none !important;
+}
+
+/* Alternative approach - hide the header container */
+.slds-page-header__row {
+    display: none !important;
+}
+
+/* Hide the Lightning page header */
+.slds-page-header__title {
+    display: none !important;
+}
+
+/* Hide the page header completely */
+.slds-page-header__detail-row {
+    display: none !important;
+}
+
+/* Hide any header with the lightning icon */
+.slds-page-header__icon {
+    display: none !important;
+}
+
+/* Hide the entire header section */
+.slds-page-header__name {
+    display: none !important;
+}
+
+/* More aggressive targeting for the blue header */
+.slds-page-header__title-wrapper {
+    display: none !important;
+}
+
+/* Hide the entire page header section */
+.slds-page-header__title-row {
+    display: none !important;
+}
+
+/* Target any element with lightning icon and text */
+.slds-page-header__title-row .slds-page-header__title {
+    display: none !important;
+}
+
+/* Hide the blue header bar completely */
+.slds-page-header__title-row .slds-page-header__title-wrapper {
+    display: none !important;
+}
+
+/* Global approach - hide any element containing "Soon Workforce Management" */
+*:contains("Soon Workforce Management") {
+    display: none !important;
+}
+
+/* Hide the specific blue header bar */
+.slds-page-header__title-row {
+    display: none !important;
+    height: 0 !important;
+    overflow: hidden !important;
+}
+

@@ -1,0 +1,62 @@
+# Salesforce DX
+.sfdx/
+.sf/
+.localdevserver/
+deploy-options.json
+.vscode/settings.json
+
+# Logs
+*.log
+logs/
+**/logs/*
+
+# OS specific files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.bak
+*.tmp
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Test results
+test-results/
+coverage/
+.nyc_output/
+
+# Salesforce cache
+**/*.dup
+.org_metadata/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Package directories
+.externalToolBuilders/
+.settings/
+.project
+.classpath
+
+# Compiled files
+**/*.class
+
+# Scratch org def
+**/orgs/scratch-def.json
+
+# Mac files
+.Spotlight-V100
+.Trashes
