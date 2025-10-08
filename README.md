@@ -8,8 +8,8 @@ This package embeds the Soon Workforce Management application into Salesforce us
 
 ```bash
 # Clone this repository
-git clone https://github.com/YOUR_ORG/soon-workforce-management.git
-cd soon-workforce-management
+git clone https://github.com/OlafJacobson/Salesforce-Soon.git
+cd Salesforce-Soon
 
 # Deploy to a scratch org
 sf org create scratch --definition-file config/project-scratch-def.json --alias soon-dev --set-default
